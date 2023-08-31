@@ -2,14 +2,14 @@
 - [Meet oS3](#meet-os3)
   - [Why oS3?](#why-os3)
 - [Your First oS3 Platform](#your-first-os3-platform)
-* Identifying Your Primary Platform
-* Clarifying Your Values
-* Defining Your Market
-* Selecting Your Partners
-* Outlining Your Content
-* Choosing Your Intro Song
+- [Naming Your Platform Ecosystem](#naming-your-platform-ecosystem)
+- [Identifying Your Primary Platform](#identifying-your-primary-platform)
+- [Clarifying Your Values](#clarifying-your-values)
+- [Defining Your Market](#defining-your-market)
+- [Selecting Your Partners](#selecting-your-partners)
+- [Outlining Your Content](#outlining-your-content)
+- [Choosing Your Onboarding Song](#choosing-your-platform-song)
 
-<a name="meet-os3"></a>
 ## Meet oS3
 oS3 (ourStory openSource operatingSystem) is a platform ecosystem framework with visual, adaptable syntax. A platform ecosystem framework provides a structure and starting point for creating your community, allowing you to focus on creating what you care about most while we sweat the details.
 
@@ -17,9 +17,8 @@ oS3 strives to provide an amazing design engineer experience while providing pow
 
 Whether you are new to platform ecosystem frameworks or have years of experience, oS3 is a framework that can grow with you. We'll help you take your first steps as a platform design engineer or give you a boost as you take your expertise to the next level. We can't wait to see what you create.
 
-<a name="why-os3"></a>
-### Why oS3?
 
+### Why oS3?
 There are a variety of tools and frameworks available to you when building an open source platform ecosystem. However, we believe oS3 is the best choice for building modern platform ecosystems.
 
 #### A Progressive Framework
@@ -36,9 +35,32 @@ oS3 is incredibly scalable. Thanks to the open source nature of GitHub and oS3's
 
 oS3 is a combination of our favorite platform frameworks in the open source community to create a comprehensive ecosystem to offer the most robust and design engineer friendly framework available. Out goal is for millions of talented developers from around the world to contribute in their own way. If you complete this first tutorial, you’ll become one of them!
 
-<a name="your-first-os3-platform"></a>
 ## Your First oS3 Platform
+The first platform that you create within your oS3 Platform Ecosystem is your Onboarding Platform. Before we dive in, we want to introduce you to the default framework that underlies everything that you will create with oS3: Dan Harmon’s Story Circle.
 
+There is no need to memorize this, because you’ll be exposed to it repeatedly throughout this documentation, but here is a summary of Dan Harmon’s Story Circle:
+- YOU: Who/what is the main character and its status quo?
+- NEED: What does the main character want that it thinks will solve its challenges?
+- GO: The main character crosses the threshold to go for what it wants.
+- SEARCH: The main character learns, goes through challenges, and adapts to discomfort?
+- FIND: The main character applies what it’s learned to get what it wanted.
+- TAKE: Main character pays the price for getting what they wanted and discovers true need.
+- RETURN: Climax and return to familiarity where character overcomes largest challenge.
+- CHANGED: Main character has evolved based on the journey and can teach others.
+
+## Naming Your Platform Ecosystem
+
+## Identifying Your Primary Platform
+
+## Clarifying Your Values
+
+## Defining Your Market
+
+## Selecting Your Partners
+
+## Outlining Your Content
+
+## Choosing Your Onboarding Song
 
 
 ourStory is a platform ecosystem framework with visual, adaptable syntax. We believe institutional development must be an engaging and fun experience to be truly transformative. ourStory takes the pain out of platform design engineering by easing common tasks used in many platform projects, such as:
@@ -54,13 +76,7 @@ ourStory is a platform ecosystem framework with visual, adaptable syntax. We bel
 * 5.4 Portfolio Platform to exchange value
 ourStory is accessible, powerful, and provides the tools required for anyone to create large, robust platform ecosystems.
 
-ourStory has a goal to become the most extensive and thorough documentation and video tutorial library of all platform ecosystem frameworks, making it a breeze for people of all ages to get started with the framework.
-
-## Naming Your Ecosystem
-### 
-
-> **Warning**  
-> Gates are a great way to learn the basics of Laravel's authorization features; however, when building robust Laravel applications you should consider using [policies](#creating-policies) to organize your authorization rules.
+ourStory has a goal to become the most extensive and thorough documentation and video tutorial library of all platform ecosystem frameworks, making it a breeze for people of all ages to get started with the framework. 
 
 ## Define the name of your open source platform ecosystem
   * YOU: Who is your target audience (When in doubt, describe yourself)? SMEs (Small & Medium Entreprises) who’s gotten used to hustling, long hours, offering up work to others for less than you’re worth, and working other jobs to supplement what you really love doing. You love what you do, but know you’re not living exactly how you want.
@@ -98,4 +114,4 @@ ourStory has a goal to become the most extensive and thorough documentation and 
     * Rapid Development
     * Transparency and Security
     * Global Accessibility
-    * Customization### 
+    * Customization
