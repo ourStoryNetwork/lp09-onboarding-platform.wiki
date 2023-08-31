@@ -1,7 +1,7 @@
 # Profile Creation
 - [Meet oS3](#meet-os3)
   - [Why oS3?](#why-os3)
-- [Your First oS3 Platform](#your-first-os3-platform)
+  - [The Story Framework](#the-story-framework)
 - [Naming Your Platform Ecosystem](#naming-your-platform-ecosystem)
 - [Identifying Your Primary Platform](#identifying-your-primary-platform)
 - [Clarifying Your Values](#clarifying-your-values)
@@ -35,7 +35,7 @@ oS3 is incredibly scalable. Thanks to the open source nature of GitHub and oS3's
 
 oS3 is a combination of our favorite platform frameworks in the open source community to create a comprehensive ecosystem to offer the most robust and design engineer friendly framework available. Out goal is for millions of talented developers from around the world to contribute in their own way. If you complete this first tutorial, you’ll become one of them!
 
-## Your First oS3 Platform
+### The Story Framework
 The first platform that you create within your oS3 Platform Ecosystem is your Onboarding Platform. Before we dive in, we want to introduce you to the default framework that underlies everything that you will create with oS3: Dan Harmon’s Story Circle.
 
 There is no need to memorize this, because you’ll be exposed to it repeatedly throughout this documentation, but here is a summary of Dan Harmon’s Story Circle:
