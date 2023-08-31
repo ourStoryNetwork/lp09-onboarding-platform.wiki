@@ -1,6 +1,7 @@
 # Profile Creation
-* Meet oS3
-* Naming Your Ecosystem
+- [Meet oS3](#meet-os3)
+  - [Why oS3?](#why-os3)
+- [Your First oS3 Platform](#your-first-os3-platform)
 * Identifying Your Primary Platform
 * Clarifying Your Values
 * Defining Your Market
@@ -8,6 +9,7 @@
 * Outlining Your Content
 * Choosing Your Intro Song
 
+<a name="meet-os3"></a>
 ## Meet oS3
 oS3 (ourStory openSource operatingSystem) is a platform ecosystem framework with visual, adaptable syntax. A platform ecosystem framework provides a structure and starting point for creating your community, allowing you to focus on creating what you care about most while we sweat the details.
 
@@ -33,6 +35,11 @@ oS3 is incredibly scalable. Thanks to the open source nature of GitHub and oS3's
 #### A Community Framework
 
 oS3 is a combination of our favorite platform frameworks in the open source community to create a comprehensive ecosystem to offer the most robust and design engineer friendly framework available. Out goal is for millions of talented developers from around the world to contribute in their own way. If you complete this first tutorial, you’ll become one of them!
+
+<a name="your-first-os3-platform"></a>
+## Your First oS3 Platform
+
+
 
 ourStory is a platform ecosystem framework with visual, adaptable syntax. We believe institutional development must be an engaging and fun experience to be truly transformative. ourStory takes the pain out of platform design engineering by easing common tasks used in many platform projects, such as:
 * 0.9 Onboarding Platform to attract contributors
