@@ -134,6 +134,22 @@ This was just a glimpse of oS3, but you already know that if you keep going, you
 - Customization
 
 ## Identifying Your Primary Platform
+When you use oS3 to create an open source platform ecosystem for your SME, one of the biggest benefits is that you can focus on what you care about most without sacrificing all of the necessities of running a successful community. (ex. you can simplify your marketing and accounting so you can focus more on your art) 
+
+In this step, take a look through the ten (10) platforms that you'll create for your platform ecosystem. Take a bit of time to rate your interest and/or experience level for each one (5 means you have a lot of interest and/or experience in the platform and want to spend a lot of time on it. 1 means you have little to no interest and/or experience in the platform and want the help of others)
+
+| Platform        | Focus             | Decentralized Office    | Institution    | Rating |
+|:----------------|:------------------|:------------------------|:---------------|:-------|
+| 0.9 Onboarding  | Community         | Chief Language Office   | Language       | 5      |
+| 9.0 Training    | Coaching          | Chief Executive Office  | Education      | 5      |
+| 1.8 Governance  | Coding            | Chief Technology Office | Sport          | 2      |
+| 8.1 Operations  | Project Mgmt      | Chief Operating Office  | Infrastructure | 4      |
+| 2.7 Product     | Product Mgmt      | Chief Data Office       | Manufacturing  | 2      |
+| 7.2 Design      | Art               | Chief Brand Office      | Research       | 4      |
+| 3.6 Story       | Creative Writing  | Chief Visionary Office  | Entertainment  | 4      |
+| 6.3 Marketing   | Social Media      | Chief Marketing Office  | Marketing      | 3      |
+| 4.5 Publication | Podcasts          | Chief Knowledge Office  | Mass Media     | 1      |
+| 5.4 Portfolio   | Accounting        | Chief Financial Office  | Economic       | 1      |
 
 ## Clarifying Your Values
 
