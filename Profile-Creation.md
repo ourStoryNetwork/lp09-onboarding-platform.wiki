@@ -1,8 +1,16 @@
 # Profile Creation
 - [Meet oS3](#meet-os3)
   - [Why oS3?](#why-os3)
-  - [The Story Framework](#the-story-framework)
+  - [The Storytelling Framework](#the-storytelling-framework)
 - [Naming Your Platform Ecosystem](#naming-your-platform-ecosystem)
+  - [YOU-Audience](#you-audience)
+  - [NEED-Challenges](#need-challenges)
+  - [GO-Framework](#go-framework)
+  - [SEARCH-Process](#search-process)
+  - [FIND-Name](#find-name)
+  - [TAKE-Sacrifices](#take-sacrifices)
+  - [RETURN-Climax](#return-climax)
+  - [CHANGED-Growth](#changed-growth)
 - [Identifying Your Primary Platform](#identifying-your-primary-platform)
 - [Clarifying Your Values](#clarifying-your-values)
 - [Defining Your Market](#defining-your-market)
@@ -11,31 +19,27 @@
 - [Choosing Your Onboarding Song](#choosing-your-platform-song)
 
 ## Meet oS3
-oS3 (ourStory openSource operatingSystem) is a platform ecosystem framework with visual, adaptable syntax. A platform ecosystem framework provides a structure and starting point for creating your community, allowing you to focus on creating what you care about most while we sweat the details.
+oS3 (ourStory openSource operatingSystem) is a platform ecosystem framework with a visual, narrative syntax. A platform ecosystem framework provides a structure and starting point for creating your community, allowing you to focus on creating what you care about most while we sweat the details.
 
 oS3 strives to provide an amazing design engineer experience while providing powerful features such as effortless collaboration, cost effectiveness, scalability, and more.
 
 Whether you are new to platform ecosystem frameworks or have years of experience, oS3 is a framework that can grow with you. We'll help you take your first steps as a platform design engineer or give you a boost as you take your expertise to the next level. We can't wait to see what you create.
 
-
 ### Why oS3?
 There are a variety of tools and frameworks available to you when building an open source platform ecosystem. However, we believe oS3 is the best choice for building modern platform ecosystems.
 
 #### A Progressive Framework
-
 We like to call oS3 a "progressive" framework. By that, we mean that oS3 grows with you. If you're just taking your first steps into platform design engineering, oS3’s vast library of documentation, guides, and video tutorials will help you learn the ropes without becoming overwhelmed.
 
 If you're a senior platform design engineer, oS3 gives you robust tools for developing a platform ecosystem that empowers individuals, SMEs, and nonprofits to decentralize multi-national institutions. oS3 is fine-tuned for building professional platform ecosystems and will be ready to handle multi-planetary workloads.
 
 #### A Scalable Framework
-
 oS3 is incredibly scalable. Thanks to the open source nature of GitHub and oS3's technology agnostic architecture, horizontal scaling with oS3 is a breeze. Our goal is for oS3 platform ecosystems applications to easily scale to handle hundreds of millions of collaborative ecosystems.
 
 #### A Community Framework
-
 oS3 is a combination of our favorite platform frameworks in the open source community to create a comprehensive ecosystem to offer the most robust and design engineer friendly framework available. Out goal is for millions of talented developers from around the world to contribute in their own way. If you complete this first tutorial, you’ll become one of them!
 
-### The Story Framework
+### The Storytelling Framework
 The first platform that you create within your oS3 Platform Ecosystem is your Onboarding Platform. Before we dive in, we want to introduce you to the default framework that underlies everything that you will create with oS3: Dan Harmon’s Story Circle.
 
 There is no need to memorize this, because you’ll be exposed to it repeatedly throughout this documentation, but here is a summary of Dan Harmon’s Story Circle:
@@ -49,6 +53,85 @@ There is no need to memorize this, because you’ll be exposed to it repeatedly 
 - CHANGED: Main character has evolved based on the journey and can teach others.
 
 ## Naming Your Platform Ecosystem
+### YOU-Audience
+> YOU: Who/what is the main character and what is their status quo?  
+
+Before we name your Open Source Platform Ecosystem, let's make sure oS3 is for you. With oS3, we have a broad target audience: `SMEs (Small & Medium Entreprises)`. We define this in a very broad sense. If you are an individual, nonprofit, or business with less than 500 employees, then you're oS3's target audience.
+
+> What is the status quo of oS3's target audience?  
+
+The SMEs that we work for are used to hustling and working long hours. They often offer to do work for less than they're worth and have a tendency to work other jobs to supplement the work that they actually love doing. 
+
+If this resonates, keep on reading.
+
+### NEED-Challenges
+> NEED: What does the main character want?  
+
+The SMEs that we're creating oS3 for have some common desires: `money`, `support`, `skill`, and `success`. More specifically:
+- SMEs have limited money, so they can't hire top talent
+- With limited talent, they don't have the skills to operate a strong business
+- With limited skills, the team takes on more responsibility and get burnt out
+- With high levels of burnout, small teams fail when competing with large/established companies
+
+### GO-Framework
+> GO: Main character makes a change to get what they want. 
+
+To overcome these challenges, you (SME) decide to use `oS3 (ourStory openSource operatingSystem` to turn one of your SMEs creative ideas into an open source platform ecosystem.
+
+### SEARCH-Process
+> SEARCH: Main character goes through challenges while searching for solutions. 
+
+Your SME uses oS3 to break up your goal, project, product, and/or company into ten (10) different platforms that allows people with different talents so other people can help you out:
+- 0.9 Onboarding Platform to attract contributors
+- 9.0 Training Platform to educate contributors
+- 1.8 Governance Platform to gamify consensus
+- 8.1 Operations Platform to manage projects
+- 2.7 Product Platform to deliver quality tools
+- 7.2 Design Platform to create engaging experiences
+- 3.6 Story Platform to develop brand mythologies
+- 6.3 Marketing Platform to connect with others
+- 4.5 Publication Platform to share perspectives
+- 5.4 Portfolio Platform to exchange value
+
+### FIND-Name
+> FIND: The main character applies what it’s learned to get what it wanted. 
+
+Now that you're thinking about your SME as a 10-platform ecosystem, let's give it a name. What will be the name of your Open Source Platform Ecosystem?
+
+```
+[YOUR OPEN SOURCE PLATFORM ECOSYSTEM NAME]
+```
+
+### TAKE-Sacrifices
+> TAKE: Main character pays the price for getting what they wanted and discovers true need.
+
+After learning a little bit more about what a platform ecosystem means for you and naming one for yourself, you start to imagine some of the sacrifices that you might need to make so your platform ecosystem can become a reality. 
+- When you give up control and empower others to get value from your ecosystem, even though you'll make more money than traditional businesses, you'll discover that you actually needed creative freedom
+- As you gain creative freedom, you might realize that instead of the support of a team, you've really been looking for connection and belonging
+- When you surrender to others taking on work that's burning you out, you'll realize that instead of skill, you've been looking for time to work on what you love so you can get a deeper sense of pride and fulfillment
+- Finally you might have to give up your old definition of success, because you'll realize that as long as you're making progress towards your goal, you're already successful
+
+### RETURN-Climax
+> RETURN: Climax and return to familiarity where character overcomes largest challenge. 
+
+By uncovering the true needs that were behind your original wants, you know understand the actual struggles that you'll be overcoming by creating an open source platform ecosystem. 
+- Perfectionism: It's okay to launch things early so others can help
+- Control: It's okay to give up control so people who resonate with your vision can help it grow even faster
+- Disconnection: By open sourcing your ideas, you can connect to a much larger pool of helpful people who share your interests
+
+### CHANGED-Growth
+> CHANGED: Main character has evolved based on the journey and can teach others in their own way. 
+
+This was just a glimpse of oS3, but you already know that if you keep going, you'll create a project that's completely different that what you originally imagined. An open source platform ecosystem will change you with:
+- Collaborative Innovation
+- Scalability and Flexibility
+- Cost Efficiency
+- Interoperability
+- Community Engagement
+- Rabid Development
+- Transparency and Security
+- Global Accessibility
+- Customization
 
 ## Identifying Your Primary Platform
 
@@ -78,7 +161,7 @@ ourStory is accessible, powerful, and provides the tools required for anyone to 
 
 ourStory has a goal to become the most extensive and thorough documentation and video tutorial library of all platform ecosystem frameworks, making it a breeze for people of all ages to get started with the framework. 
 
-## Define the name of your open source platform ecosystem
+
   * YOU: Who is your target audience (When in doubt, describe yourself)? SMEs (Small & Medium Entreprises) who’s gotten used to hustling, long hours, offering up work to others for less than you’re worth, and working other jobs to supplement what you really love doing. You love what you do, but know you’re not living exactly how you want.
   * NEED: What do you think are the three top challenges that your target audience faces? What are the wants that are missing in your target audiences life? What do they think will solve their problem?
     * Money: Little to no money, so you can't hire top talent
