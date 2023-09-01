@@ -128,7 +128,7 @@ This was just a glimpse of oS3, but you already know that if you keep going, you
 - Cost Efficiency
 - Interoperability
 - Community Engagement
-- Rabid Development
+- Rapid Development
 - Transparency and Security
 - Global Accessibility
 - Customization
