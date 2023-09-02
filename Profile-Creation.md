@@ -153,6 +153,10 @@ In this step, take a look through the ten (10) platforms that you'll create for 
 
 ## Clarifying Your Values
 
+Creating a clear brand for an open source platform ecosystem is crucial to establish a distinct identity and build trust among users and contributors. It helps convey the platform's values, vision, and purpose, attracting a community aligned with its goals. A strong brand enhances recognition, fosters community cohesion, and promotes adoption and long-term sustainability. 
+
+To get started with your ecosystem's brand, let's 
+
 ## Defining Your Market
 
 ## Selecting Your Partners
