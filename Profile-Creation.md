@@ -151,70 +151,68 @@ In this step, take a look through the ten (10) platforms that you'll create for 
 | 4.5 Publication | Podcasts          | Chief Knowledge Office  | Mass Media     | 1      |
 | 5.4 Portfolio   | Accounting        | Chief Financial Office  | Economic       | 1      |
 
+Based on how you ranked your interest/experience with each of the platforms that will be within your ecosystem, which is your main focus?
+
+```
+[YOUR OPEN SOURCE PLATFORM ECOSYSTEM’S PRIMARY PLATFORM]
+```
+
 ## Clarifying Your Values
 
 Creating a clear brand for an open source platform ecosystem is crucial to establish a distinct identity and build trust among users and contributors. It helps convey the platform's values, vision, and purpose, attracting a community aligned with its goals. A strong brand enhances recognition, fosters community cohesion, and promotes adoption and long-term sustainability. 
 
-To get started with your ecosystem's brand, let's 
+To get started with your ecosystem's brand, let's list out some keywords that will define your brand. Think about how you want your contributors and target audience to feel when they interact with your Open Source Platform Ecosystem.
+
+What is the most important value that will define your Open Source Platform Ecosystem’s brand?
+
+```
+[YOUR OPEN SOURCE PLATFORM ECOSYSTEM’S PRIMARY VALUE]
+```
 
 ## Defining Your Market
 
+You will define your Open Source Platform Ecosystem’s marketing strategy based on what you think needs to change within the broader community that you operate within. 
+
+To determine the broader community that you’re operating within, look back at the Primary Platform that you chose. Each platform has an associated institution. If you need help determining the community that your platform ecosystem is operating within, simply look at your primary platform and use the associated institution as your broader community. 
+
+Based on the institution associated with your primary platform, what is the biggest challenge that you want to address?
+
+```
+[YOUR OPEN SOURCE PLATFORM ECOSYSTEM’S PRIMARY CHALLENGE]
+```
+
 ## Selecting Your Partners
 
-## Outlining Your Content
+The largest benefit of creating an Open Source Platform Ecosystem is that you don’t have to start from scratch. There’s no need for you to reinvent the wheel. 
 
-## Choosing Your Onboarding Song
+Every company that exists is a remix of one or more other companies that came before. 
 
+With that in mind, what existing platform will you use as inspiration for the Open Source Platform Ecosystem that you create?
 
-ourStory is a platform ecosystem framework with visual, adaptable syntax. We believe institutional development must be an engaging and fun experience to be truly transformative. ourStory takes the pain out of platform design engineering by easing common tasks used in many platform projects, such as:
-* 0.9 Onboarding Platform to attract contributors
-* 9.0 Training Platform to educate contributors
-* 1.8 Governance Platform to gamify consensus
-* 8.1 Operations Platform to manage projects
-* 2.7 Product Platform to deliver quality tools
-* 7.2 Design Platform to create engaging experiences
-* 3.6 Story Platform to develop brand mythologies
-* 6.3 Marketing Platform to connect with others
-* 4.5 Publication Platform to share perspectives
-* 5.4 Portfolio Platform to exchange value
-ourStory is accessible, powerful, and provides the tools required for anyone to create large, robust platform ecosystems.
+```
+[YOUR OPEN SOURCE PLATFORM ECOSYSTEM INSPIRATION]
+```
 
-ourStory has a goal to become the most extensive and thorough documentation and video tutorial library of all platform ecosystem frameworks, making it a breeze for people of all ages to get started with the framework. 
+## Outlining Your Content 
 
+Your Open Source Platform Ecosystem will share a wide variety of content to share your perspective: Quotes, Photos, Videos, Blogs, etc. 
 
-  * YOU: Who is your target audience (When in doubt, describe yourself)? SMEs (Small & Medium Entreprises) who’s gotten used to hustling, long hours, offering up work to others for less than you’re worth, and working other jobs to supplement what you really love doing. You love what you do, but know you’re not living exactly how you want.
-  * NEED: What do you think are the three top challenges that your target audience faces? What are the wants that are missing in your target audiences life? What do they think will solve their problem?
-    * Money: Little to no money, so you can't hire top talent
-    * Support: Limited access to talent, so you don't have the necessary skills required to run a successful businesses
-    * Skill: Limited skills, so people on the team take on more and get burnt out
-    * Success: High levels of burnout, so small teams fail because they can't compete with large/established competition
-  * GO: Character decides to cross the threshold to go for what they want. What product, service, framework, etc. are you offering your target audience to help them overcome their challenge? oS3 (ourStory openSource operatingSystem) -> How to create an open source platform ecosystem for MSMEs.
-  * SEARCH: Character adapts to discomfort. What trials will they need to work through to overcome their challenge with the path that you're laying out for them? 
-    * Break up their goal, project, product, and/or company into 9 different platform teams that allow other people to help 
-    * Onboarding & Training Platform
-    * Governance Platform
-    * Operations Platform
-    * Product Platform
-    * Design Platform
-    * Story Platform
-    * Marketing Platform
-    * Publication Platform
-    * Portfolio Platform
-  * FIND: Character starts using new beliefs and skills to find what they wanted. They get what they want, but haven't gotten what they needed, because they don't know what it is yet. What will be the name of the Open Source Platform Ecosystem that you create once you complete each of these trials? ourStory: Everything Is Music
-  * TAKE: Character pays the price for what they want. This is where they learn what they truly needed (the underlying theme). What are the main sacrifices that you will have to make to create this Open Source Platform Ecosystem?
-    * Want -> Need
-    * Money -> Creative freedom
-    * Support -> Connection and belonging
-    * Skill -> Sense of pride and fulfillment 
-    * Success -> Progress towards a clearly defined goal
-  * RETURN: Target audience returns to familiarity and crosses back into order. Climax happens here. They know how to fight the villain and overcome they challenges. Based on what you've learned about yourself on this journey, what will be the largest struggles that you will overcome? Perfectionism and a need for control so you can explore your creativity, connect with others who want to help and resonate with your vision, so you can grow your skills and feel a sense of success as you make tangible progress towards your goals
-  * CHANGED: Character has changed as a result of their experiences. New beliefs and new strengths. What will be your target audiences new strengths and beliefs after completing your challenges? 
-    * Collaborative Innovation
-    * Scalability and Flexibility
-    * Cost Efficiency
-    * Interoperability
-    * Community Engagement
-    * Rapid Development
-    * Transparency and Security
-    * Global Accessibility
-    * Customization
+There’s not limit to how many different types of content that you can/will share, but it’s good to have a primary focus so you have a strong foundation. 
+
+What will be the main type of content that you will share to promote your platform ecosystem’s perspective?
+
+```
+[YOUR PLATFORM ECOSYSTEM’S PRIMARY CONTENT]
+```
+
+## Choosing Your Onboarding Song 
+
+Your platform ecosystem will have a vibe that can’t be expressed just through words and images. If you didn’t have time to explain what your platform ecosystem is all about, let’s imaging a song that would help you convey its meaning.
+
+What song represents how you want to introduce people to your platform ecosystem?
+
+```
+[YOUR PLATFORM ECOSYSTEM’S INTRO SONG]
+```
+——-
+You’ve completed all of the questions associated with onboarding each platform in your ecosystem. The following steps will walk you through how to onboard your platform ecosystem into the ourStory Network with a GitHub Pull Request.
